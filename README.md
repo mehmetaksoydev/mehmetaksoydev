@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://mehmetaksoy.dev"><img src="assets/banner.png" alt="Mehmet Aksoy: Developer & Entrepreneur" width="100%"></a>
+  <a href="https://mehmetaksoy.dev"><img src="assets/banner-v2.png" alt="Mehmet Aksoy: Developer & Entrepreneur" width="100%"></a>
 </p>
 
 ### Hi, I'm Mehmet 👋
@@ -11,7 +11,6 @@ Developer and founder from Türkiye. In 8+ years across software, advertising an
 | Product | What it does | My role |
 |---|---|---|
 | [ConBridge](https://conbridge.app) | Vulnerability monitoring with AI fixes you approve, over MCP | Founder & Developer |
-| [Defter Pro](https://defter.pro) | Invoicing and work planning for freelancers and agencies | Founder & Developer |
 | [BiletTakvimi](https://bilettakvimi.com) | Event discovery and ticket price comparison | Co-Founder & CTO |
 | [QR Matic](https://qrmatic.tr) | AI-assisted QR menus in up to 184 languages | Co-Founder & CTO |
 | [ReplyWe](https://replywe.com) | One AI inbox for six customer channels | Founder |
